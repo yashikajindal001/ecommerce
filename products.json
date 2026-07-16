@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 1499,
+    "image": "images/h.png",
+    "description": "Noise cancelling wireless headphones.",
+    "rating": 4.6
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 1999,
+    "image": "images/w.png",
+    "description": "Fitness tracking smartwatch.",
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 2999,
+    "image": "images/s.png",
+    "description": "Comfortable running shoes.",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Atomic Habits",
+    "category": "Books",
+    "price": 699,
+    "image": "images/b.png",
+    "description": "Best-selling self-help book.",
+    "rating": 4.9
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 1299,
+    "image": "images/speaker.jpg",
+    "description": "Portable Bluetooth speaker.",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "category": "Electronics",
+    "price": 899,
+    "image": "images/mouse.png",
+    "description": "RGB gaming mouse.",
+    "rating": 4.5
+  },
+  {
+    "id": 7,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 2499,
+    "image": "images/keyboard.png",
+    "description": "Mechanical gaming keyboard.",
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "name": "Laptop Backpack",
+    "category": "Fashion",
+    "price": 1199,
+    "image": "images/backpack.jpg",
+    "description": "Water-resistant backpack.",
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "name": "Men's T-Shirt",
+    "category": "Fashion",
+    "price": 599,
+    "image": "images/men t.jpg",
+    "description": "100% cotton t-shirt.",
+    "rating": 4.2
+  },
+  {
+    "id": 10,
+    "name": "Women's Kurti",
+    "category": "Fashion",
+    "price": 999,
+    "image": "images/kurti.jpg",
+    "description": "Elegant printed kurti.",
+    "rating": 4.4
+  },
+  {
+    "id": 11,
+    "name": "Sneakers",
+    "category": "Footwear",
+    "price": 2199,
+    "image": "images/sneakers.jpg",
+    "description": "Stylish casual sneakers.",
+    "rating": 4.6
+  },
+  {
+    "id": 12,
+    "name": "Formal Shoes",
+    "category": "Footwear",
+    "price": 2799,
+    "image": "images/formal.jpg",
+    "description": "Premium leather shoes.",
+    "rating": 4.5
+  },
+  {
+    "id": 13,
+    "name": "Sandals",
+    "category": "Footwear",
+    "price": 899,
+    "image": "images/sandals.jpg",
+    "description": "Comfortable daily sandals.",
+    "rating": 4.3
+  },
+  {
+    "id": 14,
+    "name": "The Alchemist",
+    "category": "Books",
+    "price": 499,
+    "image": "images/b.png",
+    "description": "Classic inspirational novel.",
+    "rating": 4.8
+  },
+  {
+    "id": 15,
+    "name": "Rich Dad Poor Dad",
+    "category": "Books",
+    "price": 599,
+    "image": "images/b.png",
+    "description": "Personal finance bestseller.",
+    "rating": 4.8
+  },
+  {
+    "id": 16,
+    "name": "Power Bank",
+    "category": "Electronics",
+    "price": 1499,
+    "image": "images/powrebank.jpg",
+    "description": "20000mAh fast charging.",
+    "rating": 4.6
+  },
+  {
+    "id": 17,
+    "name": "USB Cable",
+    "category": "Electronics",
+    "price": 299,
+    "image": "images/usbcable.jpg",
+    "description": "Fast charging USB cable.",
+    "rating": 4.2
+  },
+  {
+    "id": 18,
+    "name": "Phone Cover",
+    "category": "Electronics",
+    "price": 399,
+    "image": "images/cover.jpg",
+    "description": "Shockproof phone case.",
+    "rating": 4.3
+  },
+  {
+    "id": 19,
+    "name": "LED Desk Lamp",
+    "category": "Electronics",
+    "price": 899,
+    "image": "images/lamp.jpg",
+    "description": "Rechargeable LED lamp.",
+    "rating": 4.4
+  },
+  {
+    "id": 20,
+    "name": "Water Bottle",
+    "category": "Home",
+    "price": 499,
+    "image": "images/bottle.jpg",
+    "description": "Stainless steel bottle.",
+    "rating": 4.5
+  },
+  {
+    "id": 21,
+    "name": "Coffee Mug",
+    "category": "Home",
+    "price": 349,
+    "image": "images/mug.jpg",
+    "description": "Ceramic coffee mug.",
+    "rating": 4.3
+  },
+  {
+    "id": 22,
+    "name": "Wall Clock",
+    "category": "Home",
+    "price": 999,
+    "image": "images/w.png",
+    "description": "Modern wall clock.",
+    "rating": 4.4
+  },
+  {
+    "id": 23,
+    "name": "Study Table",
+    "category": "Furniture",
+    "price": 4999,
+    "image": "images/studytable.jpg",
+    "description": "Wooden study table.",
+    "rating": 4.6
+  },
+  {
+    "id": 24,
+    "name": "Office Chair",
+    "category": "Furniture",
+    "price": 6999,
+    "image": "images/chair.jpg",
+    "description": "Ergonomic office chair.",
+    "rating": 4.7
+  },
+  {
+    "id": 25,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 1799,
+    "image": "images/earbuds.jpg",
+    "description": "True wireless earbuds.",
+    "rating": 4.5
+  },
+  {
+    "id": 26,
+    "name": "air Dryer",
+    "category": "Beauty",
+    "price": 1599,
+    "image": "images/hairdryer.jpg",
+    "description": "Professional hair dryer.",
+    "rating": 4.4
+  },
+  {
+    "id": 27,
+    "name": "Face Wash",
+    "category": "Beauty",
+    "price": 299,
+    "image": "images/facewash.jpg",
+    "description": "Refreshing face wash.",
+    "rating": 4.3
+  },
+  {
+    "id": 28,
+    "name": "Perfume",
+    "category": "Beauty",
+    "price": 1299,
+    "image": "images/perfume.jpg",
+    "description": "Long lasting fragrance.",
+    "rating": 4.5
+  },
+  {
+    "id": 29,
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "price": 799,
+    "image": "images/yogamat.jpg",
+    "description": "Anti-slip yoga mat.",
+    "rating": 4.6
+  },
+  {
+    "id": 30,
+    "name": "Cricket Bat",
+    "category": "Sports",
+    "price": 2499,
+    "image": "images/bat.jpg",
+    "description": "English willow bat.",
+    "rating": 4.7
+  },
+  {
+    "id": 31,
+    "name": "Football",
+    "category": "Sports",
+    "price": 899,
+    "image": "images/football.jpg",
+    "description": "Professional football.",
+    "rating": 4.5
+  },
+  {
+    "id": 32,
+    "name": "Basketball",
+    "category": "Sports",
+    "price": 999,
+    "image": "images/basketball.jpg",
+    "description": "Indoor/outdoor basketball.",
+    "rating": 4.4
+  },
+  {
+    "id": 33,
+    "name": "Travel Bag",
+    "category": "Fashion",
+    "price": 1999,
+    "image": "images/travelbag.jpg",
+    "description": "Large travel bag.",
+    "rating": 4.5
+  },
+  {
+    "id": 34,
+    "name": "Wallet",
+    "category": "Fashion",
+    "price": 699,
+    "image": "images/wallet.jpg",
+    "description": "Leather wallet.",
+    "rating": 4.4
+  },
+  {
+    "id": 35,
+    "name": "Sunglasses",
+    "category": "Fashion",
+    "price": 899,
+    "image": "images/sunglasses.jpg",
+    "description": "UV protected sunglasses.",
+    "rating": 4.5
+  },
+  {
+    "id": 36,
+    "name": "Digital Camera",
+    "category": "Electronics",
+    "price": 18999,
+    "image": "images/camera.jpg",
+    "description": "High resolution camera.",
+    "rating": 4.8
+  },
+  {
+    "id": 37,
+    "name": "Tripod",
+    "category": "Electronics",
+    "price": 999,
+    "image": "images/tripod.jpg",
+    "description": "Adjustable tripod stand.",
+    "rating": 4.4
+  },
+  {
+    "id": 38,
+    "name": "Printer",
+    "category": "Electronics",
+    "price": 5999,
+    "image": "images/printer.jpg",
+    "description": "Wireless printer.",
+    "rating": 4.5
+  },
+  {
+    "id": 39,
+    "name": "Monitor",
+    "category": "Electronics",
+    "price": 9999,
+    "image": "images/monitor.jpg",
+    "description": "24-inch Full HD monitor.",
+    "rating": 4.7
+  },
+  {
+    "id": 40,
+    "name": "Gaming Chair",
+    "category": "Furniture",
+    "price": 8999,
+    "image": "images/chair.jpg",
+    "description": "Comfortable gaming chair.",
+    "rating": 4.8
+  },
+  {
+    "id": 41,
+    "name": "Notebook",
+    "category": "Books",
+    "price": 149,
+    "image": "images/notebook.jpg",
+    "description": "Hardcover notebook.",
+    "rating": 4.2
+  },
+  {
+    "id": 42,
+    "name": "Pen Set",
+    "category": "Books",
+    "price": 249,
+    "image": "images/pen.jpg",
+    "description": "Premium pen set.",
+    "rating": 4.3
+  },
+  {
+    "id": 43,
+    "name": "Desk Organizer",
+    "category": "Home",
+    "price": 699,
+    "image": "images/deskdesigner.jpg",
+    "description": "Wooden desk organizer.",
+    "rating": 4.5
+  },
+  {
+    "id": 44,
+    "name": "Table Fan",
+    "category": "Home",
+    "price": 1599,
+    "image": "images/tablefan.jpg",
+    "description": "Portable table fan.",
+    "rating": 4.4
+  },
+  {
+    "id": 45,
+    "name": "Blanket",
+    "category": "Home",
+    "price": 1299,
+    "image": "images/blanket.jpg",
+    "description": "Soft winter blanket.",
+    "rating": 4.6
+  },
+  {
+    "id": 46,
+    "name": "Pressure Cooker",
+    "category": "Home",
+    "price": 2499,
+    "image": "images/cooker.jpg",
+    "description": "5L pressure cooker.",
+    "rating": 4.7
+  },
+  {
+    "id": 47,
+    "name": "Mixer Grinder",
+    "category": "Home",
+    "price": 3499,
+    "image": "images/mixer.jpg",
+    "description": "750W mixer grinder.",
+    "rating": 4.5
+  },
+  {
+    "id": 48,
+    "name": "Rice Cooker",
+    "category": "Home",
+    "price": 2999,
+    "image": "images/ricecooker.jpg",
+    "description": "Electric rice cooker.",
+    "rating": 4.6
+  },
+  {
+    "id": 49,
+    "name": "Electric Kettle",
+    "category": "Home",
+    "price": 1499,
+    "image": "images/kettle.jpg",
+    "description": "1.5L electric kettle.",
+    "rating": 4.5
+  },
+  {
+    "id": 50,
+    "name": "Vacuum Cleaner",
+    "category": "Home",
+    "price": 5499,
+    "image": "images/vaccuum.jpg",
+    "description": "Powerful vacuum cleaner.",
+    "rating": 4.7
+  }
+]

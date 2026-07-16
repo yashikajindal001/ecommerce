@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyShop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="left">
+        <span>Free Delivery on orders above ₹499</span>
+        <span>Easy Returns</span>
+        <span>24x7 Customer Support</span>
+    </div>
+
+    <div class="right">
+        <a href="#">Track Order</a>
+        <a href="#">Help</a>
+    </div>
+</div>
+<header>
+<div class="logo">
+    <span class="blue">Easy</span>shop
+</div>
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search Products">
+    <select id="categoryFilter">
+        <option value="All">All Categories</option> 
+        <option value="Home">Home</option> 
+        <option value="Electronics">Electronics</option> 
+        <option value="Fashion">Fashion</option> 
+        <option value="Beauty">Beauty</option> 
+        <option value="Books">Books</option> 
+        <option value="Footwear">Footwear</option> 
+    </select>
+
+    <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="0-500">₹0 - ₹500</option>
+        <option value="501-1000">₹501 - ₹1000</option>
+        <option value="1001-2000">₹1001 - ₹2000</option>
+        <option value="2001">Above ₹2000</option>
+    </select>
+    <button>
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+</div>
+
+<div class="header-icons">
+    <a href="cart.html" class="cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Cart(0)
+    </a>
+    <div class="login">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </div>
+
+</div>
+</header>
+<nav>
+<a href="#" class="active">Home</a>
+<a href="#">Electronics</a>
+<a href="#">Fashion</a>
+<a href="#">Beauty</a>
+<a href="#">Books</a>
+<a href="#">Footwear</a>
+</nav>
+<section class="hero">
+<div class="hero-text">
+<h4>LIMITED TIME OFFER</h4>
+<h1>Big Summer Sale</h1>
+<h2>Up to <span>50% OFF</span></h2>
+<p>Grab the best deals on top products before the offer ends!</p>
+<button>Shop Now →</button>
+</div>
+<div class="hero-image">
+<img src="images/banner.png">
+</div>
+</section>
+
+<section class="categories">
+
+ <div class="category-card">
+<i class="fa-solid fa-mobile-screen-button"></i>
+<h3>Electronics</h3>
+<p>Latest gadgets and devices</p>
+<a href="#">Explore →</a>
+</div>
+
+<div class="category-card">
+<i class="fa-solid fa-shirt"></i>
+<h3>Fashion</h3>
+<p>Trendy styles for everyone</p>
+<a href="#">Explore →</a>
+</div>
+
+<div class="category-card">
+<i class="fa-solid fa-book-open"></i>
+<h3>Books</h3>
+<p>Explore, Learn and Get Inspired</p>
+<a href="#">Explore →</a>
+</div>
+
+<div class="category-card">
+<i class="fa-solid fa-shoe-prints"></i>
+<h3>Footwear</h3>
+<p>Comfort and Style</p>
+<a href="#">Explore →</a>
+</div>
+
+</section>
+
+
+<section class="products">
+    <h2>Featured Products</h2>
+
+    <div class="product-grid">
+        <div class="product-card">
+        <img src="h.png">
+        <h3>Headphones</h3>
+        <p>₹1499</p>
+        <button>Add to Cart</button>
+    </div>
+
+<div class="product-card">
+    <img src="s.png">
+    <h3>Shoes</h3>
+    <p>₹2999</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="w.png">
+    <h3>Watch</h3>
+    <p>₹1999</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="b.png">
+    <h3>Book</h3>
+    <p>₹699</p>
+    <button>Add to Cart</button>
+</div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
